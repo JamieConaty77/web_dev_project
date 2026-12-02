@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Snow's Winter Travel</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">home</a>
+        <a href="contact.html">contact</a>
+        <a href="about.html">about us</a>
+    </nav>
+
+    <h1 class="head">Contact Us.</h1>
+
+    <p id="basic">Have a question about a winter trip or custom itinerary? Send a message below.</p>
+
+    <section class="contact-section">
+        <form id="contact-form" action="#" method="post" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+            <span class="error-msg" id="name-error"></span>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <span class="error-msg" id="email-error"></span>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+            <span class="error-msg" id="phone-error"></span>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <span class="error-msg" id="message-error"></span>
+
+            <button type="submit">Submit</button>
+            <p class="form-status" id="form-status"></p>
+        </form>
+    </section>
+
+    <script src="js/contact.js"></script>
+</body>
+
+</html>
